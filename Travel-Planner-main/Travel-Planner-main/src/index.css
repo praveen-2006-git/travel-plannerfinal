@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* small custom shadow for buttons */
+.btn-ghost:hover {
+  background-color: rgba(0,0,0,0.03);
+}
